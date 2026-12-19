@@ -1,6 +1,6 @@
 # Novel Arfah
 
-Delapan novel karya **Arfah** di KBM. Di sini kamu bisa membaca **Bab 1** tiap novel secara gratis. Bab selanjutnya hanya ada di KBM.
+Sepuluh novel karya **Arfah** di KBM. Di sini kamu bisa membaca **Bab 1** tiap novel secara gratis. Bab selanjutnya hanya ada di KBM.
 
 > Hak cipta penuh © Arfah. Bab 1 di repo ini hanya untuk promosi dan dibaca di sini; dilarang menyalin, menerbitkan ulang, atau memperjualbelikan tanpa izin tertulis penulis. Ini bukan lisensi MIT atau lisensi bebas lainnya.
 
@@ -83,6 +83,27 @@ Di Kampung Waringin Tua, jangan pernah menjawab panggilan nama dari luar saat ma
 Mak Icih tidak tahu siapa jodoh anaknya; ia hanya memutar tasbih tiap malam dan berdoa untuk Damar, anak yatim yang bekerja sebagai kuli. Diceritakan dari hati sang ibu sampai sujud terakhirnya. Novel religi yang membuat air mata jatuh.
 
 [Baca Bab 1 gratis](tasbih-di-tangan-ibu/) · [Lanjut di KBM](https://kbm.id/book/detail/4f50f580-9921-4a19-a3a2-98409fce248d)
+
+---
+
+
+## [Rindu yang Menyeberangi Sungai](rindu-yang-menyeberangi-sungai/)
+
+<img src="rindu-yang-menyeberangi-sungai/sampul.jpg" width="160" alt="Sampul Rindu yang Menyeberangi Sungai">
+
+Setiap Magrib, beduk surau kecil memanggil Faris menyeberangi sungai dari pondok pohonnya. Di surau itu Nisa mengajar anak-anak mengaji dan Kakek Marzuki menjaga amanah tanah wakaf yang diincar pengembang. Kisah cinta yang dijaga halal, fitnah yang harus dihadapi, dan rindu yang akhirnya sampai. Novel religi 50 bab yang hangat.
+
+[Baca Bab 1 gratis](rindu-yang-menyeberangi-sungai/) · [Lanjut di KBM](https://kbm.id/book/detail/d67270c4-70ba-495d-8459-1b004bd78112)
+
+---
+
+## [Ibu Lebih Memilih Anak Tiri Ketimbang Aku](ibu-lebih-memilih-anak-tiri/)
+
+<img src="ibu-lebih-memilih-anak-tiri/sampul.jpg" width="160" alt="Sampul Ibu Lebih Memilih Anak Tiri Ketimbang Aku">
+
+Nadia anak kandung Ibu, tetapi di rumahnya sendiri ia seperti orang asing: ia yang memasak, menjaga Ibu, dan membayar obat, sedangkan Laras, kakak tirinya yang manis di depan Ibu, selalu yang dipuji. Ketika kebohongan Laras terbuka di depan keluarga besar dan Ibu meminta maaf, Nadia memaafkan, tetapi tetap pergi memilih hidupnya sendiri. Drama keluarga di kota, 50 bab.
+
+[Baca Bab 1 gratis](ibu-lebih-memilih-anak-tiri/) · [Lanjut di KBM](https://kbm.id/book/detail/23528bef-243f-4616-ab15-075c9eb90376)
 
 ---
 
