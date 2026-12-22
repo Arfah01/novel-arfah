@@ -1,6 +1,6 @@
 # Novel Arfah
 
-Sepuluh novel karya **Arfah** di KBM. Di sini kamu bisa membaca **Bab 1** tiap novel secara gratis. Bab selanjutnya hanya ada di KBM.
+Dua belas novel karya **Arfah** di KBM. Di sini kamu bisa membaca **Bab 1** tiap novel secara gratis. Bab selanjutnya hanya ada di KBM.
 
 > Hak cipta penuh © Arfah. Bab 1 di repo ini hanya untuk promosi dan dibaca di sini; dilarang menyalin, menerbitkan ulang, atau memperjualbelikan tanpa izin tertulis penulis. Ini bukan lisensi MIT atau lisensi bebas lainnya.
 
@@ -104,6 +104,26 @@ Setiap Magrib, beduk surau kecil memanggil Faris menyeberangi sungai dari pondok
 Nadia anak kandung Ibu, tetapi di rumahnya sendiri ia seperti orang asing: ia yang memasak, menjaga Ibu, dan membayar obat, sedangkan Laras, kakak tirinya yang manis di depan Ibu, selalu yang dipuji. Ketika kebohongan Laras terbuka di depan keluarga besar dan Ibu meminta maaf, Nadia memaafkan, tetapi tetap pergi memilih hidupnya sendiri. Drama keluarga di kota, 50 bab.
 
 [Baca Bab 1 gratis](ibu-lebih-memilih-anak-tiri/) · [Lanjut di KBM](https://kbm.id/book/detail/23528bef-243f-4616-ab15-075c9eb90376)
+
+---
+
+## [Fitnah dari Sebelah Rumah](fitnah-dari-sebelah-rumah/)
+
+<img src="fitnah-dari-sebelah-rumah/sampul.jpg" width="160" alt="Sampul Fitnah dari Sebelah Rumah">
+
+Maya hanya pulang kerja kehujanan bersama teman-teman tokonya. Tapi foto yang dipotong orang membuat seluruh gang percaya ia selingkuh dengan Andi, teman kerjanya. Janda muda sebelah rumah yang mengincar suaminya dan ibu-ibu tukang gosip menyebarkan fitnah itu ke mana-mana, sampai Rian, suami Maya sendiri, lebih percaya tetangga daripada istrinya. Maya memilih pergi dan membiarkan kebenaran bekerja pelan-pelan, sampai nama Maya bersih kembali — tapi ada luka yang tidak sembuh hanya dengan kata maaf. Drama rumah tangga di kota, 50 bab.
+
+[Baca Bab 1 gratis](fitnah-dari-sebelah-rumah/) · [Lanjut di KBM](https://kbm.id/book/detail/c76ee7a8-214b-486c-9e99-acf649a48b55)
+
+---
+
+## [Di Antara Cinta dan Sahabatku](di-antara-cinta-dan-sahabatku/)
+
+<img src="di-antara-cinta-dan-sahabatku/sampul.jpg" width="160" alt="Sampul Di Antara Cinta dan Sahabatku">
+
+Bima, Laras, dan Fajar bersahabat sejak sekolah sampai kerja di kota yang sama. Bima yang ceria diam-diam mencintai Laras, tetapi Laras mencintai Fajar. Ketika Laras dan Fajar menikah, Bima membantu menyiapkan pernikahan mereka sambil tersenyum paling lebar, lalu pergi jauh dan tetap sendiri. Lukisan dan novelnya terkenal — lukisan wajah Laras yang tidak pernah Laras kenali, dan novel kisah mereka bertiga yang mereka baca tanpa sadar. Persahabatan mereka utuh sampai tua, hanya cinta Bima yang tidak pernah terucap. Novel roman 50 bab.
+
+[Baca Bab 1 gratis](di-antara-cinta-dan-sahabatku/) · [Lanjut di KBM](https://kbm.id/book/detail/950bbf92-4518-41a5-8e4b-b167f030a81c)
 
 ---
 
